@@ -1,0 +1,14 @@
+LEARNMATE PH - HOW TO RUN
+
+1. Open this folder in VS Code (File > Open Folder). You should see package.json right away.
+2. Open the file ".env.local" and fill in the blanks (SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY,
+   TEACHER_PASSWORD, ANTHROPIC_API_KEY). Save it.
+3. One time only: open supabase.com > your project > SQL Editor > paste everything from
+   "supabase-setup.sql" > Run.
+4. Open the terminal in VS Code (Ctrl+`) and run:
+        npm install
+        npm run dev
+5. Open http://localhost:3000
+
+Teacher login: username  annamae  (or "Anna Mae")  + the TEACHER_PASSWORD you wrote.
+Students use "Sign up (student)" on the login page.
