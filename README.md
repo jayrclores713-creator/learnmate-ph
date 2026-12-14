@@ -1,33 +1,24 @@
 # LearnMate PH
 
-A colorful elementary practice reviewer built with Next.js, React and TypeScript.
+A colorful practice reviewer for Grade 2 and Grade 5 learners in the Philippines, with student accounts, a teacher dashboard, and an AI helper that turns lesson files into quiz questions.
 
-## Requirements
-- Node.js 20.9 or newer
-- npm
+**Live demo:** https://learnmate-ph.vercel.app
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `learnmate-ph` folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Run `npm install`.
-5. Run `npm run dev`.
-6. Open http://localhost:3000.
+## Features
+- **Student accounts:** sign up with a username and password, take timed quizzes, and keep a score history.
+- **Subjects by grade:** Grade 2 and Grade 5 lists, filtered by quarter and difficulty (English, Filipino, Mathematics, Science, Makabansa, GMRC, MAPEH, EPP and more).
+- **Teacher dashboard:** one teacher account sees every student's quizzes, averages and activity, and can reset passwords.
+- **Question generator:** upload a PDF, Word file, text or image and get multiple-choice questions to review before publishing.
+- **Shared question bank:** questions the teacher adds are saved online for all students.
 
-## Included features
-- Student and teacher modes (demo role switch; no real authentication)
-- Grade 2 and Grade 5 practice content
-- English, Mathematics, Science, Filipino and Araling Panlipunan
-- Quarter and difficulty filters
-- Timed multiple-choice quizzes, scoring and explanations
-- Quiz history and progress summaries
-- Teacher question creation and deletion
-- Local browser storage for custom questions and attempts
+## Built with
+Next.js 16 · React 19 · TypeScript · Supabase (PostgreSQL) · Vercel · Gemini or Claude API for question generation
 
-## Important notes
-- This is a local-first starter application. Data is stored in the browser that is used to run it. Clearing browser storage removes locally saved records.
-- Teacher mode is a demonstration interface, not secure access control. Add a server-side authentication system and database before deploying for real students.
-- Sample questions are original practice questions and are not represented as official DepEd assessment materials. Verify lessons against the current curriculum before classroom use.
+## Run it locally
+1. `npm install`
+2. Copy `.env.example` to `.env.local` and fill in the values.
+3. Run `supabase-setup.sql` once in the Supabase SQL Editor.
+4. `npm run dev`, then open http://localhost:3000
 
-## Accounts (teacher + students)
-See `.env.example` for the settings and `supabase-setup.sql` for the database tables.
+## Security notes
+Passwords are hashed with bcrypt, sessions use signed httpOnly cookies, and the database is reachable only from the server. Secrets live in `.env.local` and Vercel settings, never in the repository.

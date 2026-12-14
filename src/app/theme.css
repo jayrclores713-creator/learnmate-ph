@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap');
+/* LearnMate PH theme: school notebook, sticker cards, Philippine sun */
+:root{--ink:#1d2a5f;--muted:#6b76a0;--blue:#2f4bd8;--blue-dark:#2238b8;--line:#e1e6f6;--bg:#fffdf7;--sun:#ffc93c;--sun-dark:#d9a21a;--edge:#e3e8fa;--shadow:0 4px 0 var(--edge)}
+body{background:var(--bg)}
+h1,h2,.panel-title,.question-title,.auth-card h1{font-family:'Baloo 2','Nunito',sans-serif;letter-spacing:-.01em}
+.main-area{background:repeating-linear-gradient(to bottom,transparent 0 31px,#e8edfb 31px 32px)}
+.topbar{background:#fffdf7ee;backdrop-filter:blur(8px);border-bottom:2px dashed #dbe1f6}
+.sidebar{background:#fff;border-right:2px dashed #d5dcf4}
+.nav-list button{border-radius:14px;transition:background .15s,transform .15s}
+.nav-list button:hover{background:#eef1ff}
+.nav-list button.selected{background:var(--ink);color:#fff;box-shadow:0 3px 0 #0f1a45}
+.nav-list button.selected svg{color:var(--sun)}
+.role-badge{background:#ffeaa8;color:#6b4a00;border-radius:999px}
+.timer-chip{background:#fff3c4;color:#6b4a00;border-radius:999px;font-weight:800}
+
+/* sticker cards */
+.stat-card,.white-panel,.quiz-panel,.practice-panel,.subject-card,.history-table,.students-table,.bank-item,.activity-row,.review-item,.help-card,.notice-box,.auth-card{border:1.5px solid var(--line);border-radius:20px;box-shadow:var(--shadow);background:#fff}
+.subject-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.subject-card:hover{transform:translateY(-3px);border-color:#b9c4f5;box-shadow:0 7px 0 #d9e0fa}
+.subject-card.chosen{border-color:var(--blue);box-shadow:0 5px 0 #b9c4f5}
+.subject-icon{border-radius:16px;transition:transform .2s}
+.subject-card:hover .subject-icon{transform:rotate(-6deg) scale(1.06)}
+
+/* tactile buttons */
+.primary-button,.secondary-button,.start-button,.finish-button{border-radius:14px;font-weight:800;transition:transform .12s,box-shadow .12s,background .15s}
+.primary-button,.start-button,.finish-button{background:var(--blue);color:#fff;border:0;box-shadow:0 4px 0 #1d33a6}
+.primary-button:hover,.start-button:hover{background:#3a56e6;transform:translateY(-1px)}
+.primary-button:active,.start-button:active,.finish-button:active{transform:translateY(3px);box-shadow:0 1px 0 #1d33a6}
+.primary-button:disabled,.start-button:disabled{background:#aab4e6;box-shadow:0 4px 0 #8f9bd6;transform:none;cursor:not-allowed}
+.secondary-button{background:#fff;border:2px solid var(--line);color:var(--ink);box-shadow:0 3px 0 var(--edge)}
+.secondary-button:hover{border-color:#b9c4f5}
+.secondary-button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.delete-button{border-radius:12px}
+
+/* the memorable moment: the Philippine sun welcome banner */
+.welcome-banner{position:relative;overflow:hidden;isolation:isolate;border:0;border-radius:26px;color:#fff;background:linear-gradient(135deg,#1d2a5f,#2b3f9e);box-shadow:0 6px 0 #0f1a45}
+.welcome-banner::before{content:"";position:absolute;z-index:-1;width:900px;height:900px;right:-330px;top:-470px;background:repeating-conic-gradient(from 0deg,#ffd45a38 0 6deg,transparent 6deg 18deg);border-radius:50%;animation:rays 90s linear infinite}
+.welcome-banner::after{content:"";position:absolute;z-index:-1;width:150px;height:150px;right:34px;top:-48px;border-radius:50%;background:radial-gradient(circle,#ffe27a,var(--sun) 70%);box-shadow:0 0 0 14px #ffc93c33,0 0 0 30px #ffc93c1a}
+.welcome-banner h1{color:#fff;font-size:clamp(28px,4vw,40px);line-height:1.05}
+.welcome-banner p,.welcome-banner .welcome-note{color:#d4dcfb}
+.welcome-banner .eyebrow{color:var(--sun)}
+.welcome-banner .primary-button{background:var(--sun);color:var(--ink);box-shadow:0 4px 0 var(--sun-dark)}
+.welcome-banner .primary-button:active{box-shadow:0 1px 0 var(--sun-dark)}
+@keyframes rays{to{transform:rotate(360deg)}}
+
+/* quiz */
+.answer-list button{border-radius:16px;box-shadow:0 3px 0 var(--edge);transition:transform .12s,border-color .15s}
+.answer-list button:hover{transform:translateY(-2px);border-color:#9fb0f4}
+.answer-list button:active{transform:translateY(2px)}
+.option-letter{border-radius:10px;font-family:'Baloo 2',sans-serif;font-weight:800}
+.quiz-encouragement{background:#fff7d6;border-radius:14px}
+
+/* results: celebrate */
+.result-hero{border-radius:26px;background:linear-gradient(180deg,#fff6cf,#fff);border:1.5px solid #ffe08a;box-shadow:0 5px 0 #ffe9a8}
+.result-confetti{display:inline-block;animation:pop .7s cubic-bezier(.2,1.5,.4,1) both}
+.score-circle{animation:pop .8s .15s cubic-bezier(.2,1.5,.4,1) both;box-shadow:0 0 0 8px #ffc93c33}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* tables */
+.history-row:hover,.students-row:hover{background:#f6f8ff}
+.history-head,.students-head{background:#f3f5ff;color:var(--ink)}
+
+/* modals + inputs */
+.modal-backdrop{backdrop-filter:blur(5px);background:#1d2a5f66}
+.add-modal{border-radius:24px;border:1.5px solid var(--line);box-shadow:0 8px 0 var(--edge),0 30px 60px #1d2a5f33}
+input:not([type=checkbox]):not([type=file]),select,textarea{border-radius:12px}
+input:focus,select:focus,textarea:focus{border-color:var(--blue)!important;box-shadow:0 0 0 4px #2f4bd822}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* login screen */
+.auth-page{position:relative;overflow:hidden;background:repeating-linear-gradient(to bottom,#fffdf7 0 31px,#e8edfb 31px 32px)}
+.auth-page::before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-200px;border-radius:50%;background:radial-gradient(circle,#ffe27a,var(--sun) 55%,#ffc93c00 56%),repeating-conic-gradient(#ffc93c33 0 6deg,transparent 6deg 18deg)}
+.auth-card{position:relative;box-shadow:0 6px 0 var(--edge),0 24px 50px #1d2a5f1f}
+.auth-tabs{background:#eef1ff}
+.auth-tabs button.active{background:var(--ink);color:#fff;box-shadow:0 2px 0 #0f1a45}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
